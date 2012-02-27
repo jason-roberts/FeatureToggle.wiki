@@ -56,7 +56,7 @@ Add an entry to your AppSettings section to control the value of the SaveToPdfFe
 </appSettings>
 ```
 
-__Note the convention FeatureToggle.<class name>
+Note the convention FeatureToggle.<class name>
 
 Now you can use the Toggle in code:
 ```c#
