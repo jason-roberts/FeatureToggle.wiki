@@ -1,3 +1,5 @@
+## An antidote to source control branching sickness for .Net developers
+
 FeatureToggle is a simple library using the Feature Toggle design/release/continuous integration pattern.
 
 FeatureToggle is designed for ease of use:
