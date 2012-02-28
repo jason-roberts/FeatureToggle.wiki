@@ -89,6 +89,20 @@ else
    HideSavePdfButton();
 ```
 
+### EnabledOnOrAfterDateFeatureToggle and EnabledOnOrBeforeDateFeatureToggle
+
+Create a Toggle for the feature you want to control by inheriting from EnabledOnOrAfterDateFeatureToggle or EnabledOnOrBeforeDateFeatureToggle- there's no need to override anything:
+```c#
+private class SaveToPdfFeatureToggle : EnabledOnOrAfterDateFeatureToggle { }
+```
+
+Add an entry to your AppSettings section to control the value of the EnabledOnOrAfterDateFeatureToggle
+```
+<appSettings>
+   <add key="FeatureToggle.SaveToPdfFeatureToggle " value="1/1/2000 00:00:00"/>
+</appSettings>
+```
+And then use in the same way as other toggles.
 
 ### SqlFeatureToggle
 This Toggle gets it's value from a Sql Server database. You can use to turn enable a Feature from a single point when the Feature spans a number of applications, services, layers, etc.
