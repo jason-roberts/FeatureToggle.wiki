@@ -2,8 +2,18 @@
 
 FeatureToggle is a simple library using the Feature Toggle design/release/continuous integration pattern.
 
-FeatureToggle is designed for ease of use:
+# Now available on NuGet!!
+```
+PM> Install-Package FeatureToggle
+```
 
+```
+PM> Install-Package FeatureToggle.WPFExtensions
+```
+### Getting Started
+
+FeatureToggle is designed for ease of use:
+```
 1 Create a (strongly typed) toggle
 ```c#
 public class MyAwesomeFeature : SimpleFeatureToggle {}
