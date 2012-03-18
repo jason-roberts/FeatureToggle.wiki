@@ -43,6 +43,7 @@ Types of toggles available:
 * AlwaysOnFeatureToggle
 * EnabledOnOrAfterDateFeatureToggle
 * EnabledOnOrBeforeDateFeatureToggle
+* EnabledBetweenDatesFeatureToggle
 * SimpleFeatureToggle
 * SqlFeatureToggle
 
@@ -109,7 +110,23 @@ private class SaveToPdfFeatureToggle : EnabledOnOrAfterDateFeatureToggle { }
 Add an entry to your AppSettings section to control the value of the EnabledOnOrAfterDateFeatureToggle
 ```
 <appSettings>
-   <add key="FeatureToggle.SaveToPdfFeatureToggle " value="1/1/2000 00:00:00"/>
+   <add key="FeatureToggle.SaveToPdfFeatureToggle " value="01/01/2000 00:00:00"/>
+</appSettings>
+```
+And then use in the same way as other toggles.
+
+
+### EnabledBetweenDatesFeatureToggle
+
+Create a Toggle for the feature you want to control by inheriting from EnabledBetweenDatesFeatureToggle - there's no need to override anything:
+```c#
+private class SaveToPdfFeatureToggle : EnabledBetweenDatesFeatureToggle { }
+```
+
+Add an entry to your AppSettings section to control the value of the EnabledBetweenDatesFeatureToggle (start date | end date)
+```
+<appSettings>
+   <add key="FeatureToggle.SaveToPdfFeatureToggle " value="01/01/2000 00:00:00 | 01/01/2001 00:00:00"/>
 </appSettings>
 ```
 And then use in the same way as other toggles.
