@@ -28,7 +28,9 @@ public class MyAwesomeFeature : SimpleFeatureToggle {}
 ```
 3 Use the toggle in code:
 ```c#
-if (!MyAwesomeFeature.FeatureEnabled)  
+var myAwesomeFeature = new MyAwesomeFeature ();
+
+if (!myAwesomeFeature.FeatureEnabled)  
 {
    // code to disable stuff (e.g. UI buttons, etc)
 }
