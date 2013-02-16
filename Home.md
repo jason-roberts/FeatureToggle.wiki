@@ -1,3 +1,7 @@
+**News**
+
+WinRT support is currently being worked on so you can have feature toggles in your Windows 8 apps :)
+
 ## An antidote to source control branching sickness for .Net developers
 
 FeatureToggle is a simple library using the Feature Toggle design/release/continuous integration pattern.
