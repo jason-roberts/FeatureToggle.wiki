@@ -8,7 +8,7 @@ FeatureToggle is a simple library using the Feature Toggle design/release/contin
 
 Supports: .Net 4 apps, WPF visibility value converter, Windows Phone 7 Mango
 
-# Latest Release (v 1.1.1) Now available on NuGet!!
+# Latest Release (v 1.1.1 6/5/2012) Now available on NuGet!!
 ```
 PM> Install-Package FeatureToggle
 ```
