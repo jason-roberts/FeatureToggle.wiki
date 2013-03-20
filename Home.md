@@ -21,7 +21,7 @@ PM> Install-Package FeatureToggle.WPFExtensions
 ### Getting Started
 
 FeatureToggle is designed for ease of use:
-```
+
 1 Create a (strongly typed) toggle
 ```c#
 public class MyAwesomeFeature : SimpleFeatureToggle {}
